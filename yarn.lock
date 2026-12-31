@@ -3093,12 +3093,12 @@ __metadata:
   linkType: hard
 
 "https-proxy-agent@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "https-proxy-agent@npm:7.0.6"
+  version: 7.0.7
+  resolution: "https-proxy-agent@npm:7.0.7"
   dependencies:
     agent-base: "npm:^7.1.2"
     debug: "npm:4"
-  checksum: 10c0/f729219bc735edb621fa30e6e84e60ee5d00802b8247aac0d7b79b0bd6d4b3294737a337b93b86a0bd9e68099d031858a39260c976dc14cdbba238ba1f8779ac
+  checksum: 10c0/b70ea3098269807f5a37910c42f5d67458570fcfbe2ea5ab402364491a7728fd6ea2de00927055c2cc8051c3bf108b65212f9893ffc0073c059844ccfd43cd4c
   languageName: node
   linkType: hard
 
@@ -3924,9 +3924,9 @@ __metadata:
   linkType: hard
 
 "magic-bytes.js@npm:^1.13.0":
-  version: 1.14.3
-  resolution: "magic-bytes.js@npm:1.14.3"
-  checksum: 10c0/dbb1278c719ebef31ef1790c533253dc97f57b638a990c30133849e6fe3d4cbc3c4c141d0099fbaec1e78474cb662ea3dd5a45db060eedba56fbbfc43d650c7c
+  version: 1.14.5
+  resolution: "magic-bytes.js@npm:1.14.5"
+  checksum: 10c0/94eea171c18785c340b97fa1c526ccde9a84ed8e92e6a0ff46637973653e5c458e668a90a901401c1c6d730c4428b6aab57af30235b6e7a62bda3716bdd5fcc0
   languageName: node
   linkType: hard
 
@@ -3979,12 +3979,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.1, minimatch@npm:^11.0.5":
-  version: 11.0.30
-  resolution: "minimatch@npm:11.0.30"
+  version: 11.0.31
+  resolution: "minimatch@npm:11.0.31"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/c4618190164a5f9c1286ce41ac41eaf0ba109a4e870d7ffe79f0e3dbb95c3cdb12edd2ce766bd105422c6436b82a3286328d90c05a2d594770be1baf56b5045c
+  checksum: 10c0/9117250396cee1f71bb6e191f76193fe0ed802e955913ca6dfe0f4dc7b0858a340f729abb34ca235043edb805e59126a120830d60d3cbbd5a9dfa7ed34dc4a34
   languageName: node
   linkType: hard
 
