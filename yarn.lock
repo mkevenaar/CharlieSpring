@@ -1841,8 +1841,8 @@ __metadata:
   linkType: hard
 
 "bare-stream@npm:^2.6.4":
-  version: 2.13.4
-  resolution: "bare-stream@npm:2.13.4"
+  version: 2.13.5
+  resolution: "bare-stream@npm:2.13.5"
   dependencies:
     b4a: "npm:^1.8.1"
     streamx: "npm:^2.25.0"
@@ -1858,7 +1858,7 @@ __metadata:
       optional: true
     bare-events:
       optional: true
-  checksum: 10c0/df8e4567cb6721b2e743762e82d4a15f0a1c28c0f0ace3b0fd1e9cc835ffee29880e624dcc0f3a32bcaa629d2a4edfad44dd15abbe514dae5511cb194df8f8d7
+  checksum: 10c0/7fb53682cfc0d04047fc3f37afaffb4bae7920f8a2a8aaa01632fd49b94268293aa2ee74ab42288f40b61678b69899135d831333a3842441ff599ec7cbba2eba
   languageName: node
   linkType: hard
 
@@ -2423,9 +2423,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.513":
-  version: 1.5.515
-  resolution: "electron-to-chromium@npm:1.5.515"
-  checksum: 10c0/545ffb14cb1e6f2f4f595ca0f8d949a12f18b71a74d68e2650636a7ccca0f8ff0648c63305cebbd541a07a4c302679b026f5b67effc28e9916e3064a0f65f45f
+  version: 1.5.517
+  resolution: "electron-to-chromium@npm:1.5.517"
+  checksum: 10c0/bc84bd10d0d391a977197ad37eb033334638f4fca539fff4b6efb5389b05c9c20696bfc47863dae512408e054717f492f968407d3196c65b18a3b6d27cad0988
   languageName: node
   linkType: hard
 
